@@ -4,5 +4,14 @@
   "artist": "",
   "author": "",
   "cover": "https://i.imgur.com/yFMG7cF.jpeg",
-  "chapters": {}
+  "chapters": {
+    "1": {
+      "title": "chapter 1",
+      "volume": "",
+      "last_updated": "1797097940",
+      "groups": {
+        "": "/proxy/api/imgchest/chapter/agyvmo2zwy8"
+      }
+    }
+  }
 }
